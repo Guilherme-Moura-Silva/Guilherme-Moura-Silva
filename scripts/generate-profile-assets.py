@@ -16,16 +16,42 @@ def fetch(path):
     with urlopen(request, timeout=30) as response:
         return json.load(response)
 
+# Use GitHub's language statistics when available. New repositories may
+# need time for GitHub to calculate them, so count source files as a fallback.
+extensions = {
+    ".java": "Java", ".js": "JavaScript", ".jsx": "JavaScript",
+    ".ts": "TypeScript", ".tsx": "TypeScript", ".html": "HTML",
+    ".htm": "HTML", ".css": "CSS", ".py": "Python",
+    ".c": "C", ".cpp": "C++", ".cs": "C#", ".php": "PHP",
+    ".rb": "Ruby", ".go": "Go", ".rs": "Rust", ".kt": "Kotlin",
+    ".swift": "Swift", ".vue": "Vue", ".dart": "Dart",
+}
+excluded_dirs = {".github", "node_modules", "vendor", "dist", "build", ".git"}
+def source_languages(repo):
+    branch = repo.get("default_branch") or "main"
+    tree = fetch("/repos/" + repo["full_name"] + "/git/trees/" + branch + "?recursive=1")
+    result = collections.Counter()
+    for entry in tree.get("tree", []):
+        path = Path(entry["path"])
+        if entry.get("type") != "blob" or excluded_dirs.intersection(path.parts):
+            continue
+        language = extensions.get(path.suffix.lower())
+        if language and entry.get("size", 0) > 0:
+            result[language] += entry["size"]
+    return result
+
 counts = collections.Counter()
 page = 1
 while True:
     repos = fetch(f"/users/{owner}/repos?type=owner&per_page=100&page={page}")
     for repo in repos:
         if not repo["fork"] and not repo["private"] and repo["name"].lower() != owner.lower():
-            counts.update(fetch("/repos/" + repo["full_name"] + "/languages"))
+            languages = fetch("/repos/" + repo["full_name"] + "/languages")
+            counts.update(languages or source_languages(repo))
     if len(repos) < 100:
         break
     page += 1
+print("Detected languages:", dict(counts))
 
 items = counts.most_common()
 total = sum(counts.values())
