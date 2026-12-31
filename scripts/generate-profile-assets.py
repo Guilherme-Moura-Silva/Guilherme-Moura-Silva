@@ -35,7 +35,6 @@ colors = ["#eeeeee", "#c7c7c7", "#a7a7a7", "#888888", "#707070", "#595959", "#44
 rows = (len(items) + 1) // 2
 height = 78 + max(rows, 1) * 24
 parts = [f'<svg xmlns="http://www.w3.org/2000/svg" width="540" height="{height}" viewBox="0 0 540 {height}" role="img" aria-label="Most used languages">',
-         f'<rect width="540" height="{height}" rx="8" fill="#151515"/>',
          '<g font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#e5e5e5">',
          '<text x="270" y="23" text-anchor="middle" font-size="15">Most used languages</text>',
          '<defs><clipPath id="bar"><rect x="22" y="35" width="496" height="9" rx="4.5"/></clipPath></defs>',
