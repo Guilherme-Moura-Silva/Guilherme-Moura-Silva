@@ -3,12 +3,16 @@
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=34&duration=2800&pause=900&color=E5E5E5&center=true&vCenter=true&width=700&height=70&lines=Guilherme+Moura+Silva;Engenharia+de+Software" alt="Guilherme Moura Silva" />
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=800&color=B0B0B0&center=true&vCenter=true&width=620&height=40&lines=Java+%7C+POO+%7C+Gest%C3%A3o+de+Projetos;Futuro+Project+Manager;Pronto+para+o+pr%C3%B3ximo+sprint..." alt="Engenharia de Software e Gestão de Projetos" />
 
-[![GitHub](https://img.shields.io/badge/GitHub-Guilherme--Moura--Silva-151515?style=for-the-badge&logo=github&logoColor=E5E5E5)](https://github.com/Guilherme-Moura-Silva)
-![UCSAL](https://img.shields.io/badge/UCSAL-Engenharia_de_Software-151515?style=for-the-badge&logoColor=A8A8A8)
+![Portfólio em preparação](https://img.shields.io/badge/Portfólio-777777?style=for-the-badge&logo=googlechrome&logoColor=white)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-151515?style=for-the-badge&logo=linkedin&logoColor=E5E5E5)](https://www.linkedin.com/feed/foryou/)
+[![E-mail](https://img.shields.io/badge/E--mail-151515?style=for-the-badge&logo=gmail&logoColor=E5E5E5)](mailto:guilherme.moura.contact@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-151515?style=for-the-badge&logo=instagram&logoColor=E5E5E5)](https://www.instagram.com/guiim0ura/)
+
+<!-- Portfólio em preparação. Quando estiver pronto, adicione o link ao badge. -->
 
 </div>
 
-## Sobre mim
+## `>` Sobre mim
 
 Sou Guilherme Moura Silva, estudante do 3º semestre de Engenharia de Software na UCSAL, em Camaçari, BA. Meu objetivo é me tornar Project Manager, unindo conhecimentos de desenvolvimento de software e gestão de projetos de TI.
 
@@ -33,7 +37,7 @@ public class Developer {
 - Foco em Java, programação orientada a objetos e gestão de projetos de TI
 - Estudando banco de dados e fundamentos de Engenharia de Software
 
-## Linguagens e tecnologias
+## `>` Linguagens e tecnologias
 
 <div align="center">
 
@@ -47,7 +51,7 @@ public class Developer {
 
 </div>
 
-## Frameworks e banco de dados
+## `>` Frameworks e banco de dados
 
 <div align="center">
 
@@ -56,7 +60,7 @@ public class Developer {
 
 </div>
 
-## Ferramentas
+## `>` Ferramentas
 
 <div align="center">
 
@@ -66,21 +70,7 @@ public class Developer {
 
 </div>
 
-## Contato e portfólio
-
-<div align="center">
-
-[![E-mail](https://img.shields.io/badge/E--mail-151515?style=for-the-badge&logo=gmail&logoColor=E5E5E5)](mailto:guilherme.moura.contact@gmail.com)
-
-<!-- [LinkedIn](https://www.linkedin.com/in/SEU-USUARIO/) -->
-
-**Portfólio** · Em preparação
-
-<!-- Substitua a linha acima por [Portfólio](https://SEU-PORTFOLIO) quando tiver o link. -->
-
-</div>
-
-## Estatísticas
+## `>` Estatísticas
 
 <div align="center">
 
@@ -91,7 +81,7 @@ public class Developer {
 
 </div>
 
-## Contribuições
+## `>` Contribuições
 
 <div align="center">
   <img src="./profile-3d-contrib/profile-night-transparent.svg" alt="Gráfico 3D de contribuições" width="100%" />
