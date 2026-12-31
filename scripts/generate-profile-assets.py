@@ -21,7 +21,7 @@ page = 1
 while True:
     repos = fetch(f"/users/{owner}/repos?type=owner&per_page=100&page={page}")
     for repo in repos:
-        if not repo["fork"] and not repo["private"]:
+        if not repo["fork"] and not repo["private"] and repo["name"].lower() != owner.lower():
             counts.update(fetch("/repos/" + repo["full_name"] + "/languages"))
     if len(repos) < 100:
         break
