@@ -71,10 +71,9 @@ public class Developer {
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Guilherme-Moura-Silva&show_icons=true&locale=pt-br&bg_color=151515&title_color=E5E5E5&text_color=F5F5F5&icon_color=A8A8A8&border_color=454545" alt="Estatísticas do GitHub" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Guilherme-Moura-Silva&layout=compact&langs_count=6&bg_color=151515&title_color=E5E5E5&text_color=F5F5F5&border_color=454545" alt="Linguagens mais usadas" />
+<img src="./github-stats.svg" alt="Estatísticas do GitHub" />
 
-<img src="https://streak-stats.demolab.com?user=Guilherme-Moura-Silva&hide_border=true&background=151515&ring=A8A8A8&fire=A8A8A8&currStreakLabel=E5E5E5&sideLabels=E5E5E5&dates=999999&currStreakNum=F5F5F5&sideNums=F5F5F5" alt="Sequência de contribuições" />
+<img src="./github-languages.svg" alt="Linguagens mais usadas" />
 
 </div>
 
@@ -83,4 +82,17 @@ public class Developer {
 <div align="center">
   <img src="./profile-3d-contrib/profile-night-transparent.svg" alt="Gráfico 3D de contribuições" width="100%" />
   <sub>Pronto para o próximo sprint.</sub>
+</div>
+
+## `>` Contato
+
+<div align="center">
+
+![Portfólio em construção](https://img.shields.io/badge/Portfólio_em_construção-777777?style=for-the-badge&logo=googlechrome&logoColor=white)
+[![E-mail](https://img.shields.io/badge/E--mail-guilherme.moura.contact%40gmail.com-151515?style=for-the-badge&logo=gmail&logoColor=E5E5E5)](mailto:guilherme.moura.contact@gmail.com)
+
+<!-- Adicione o link do portfólio ao botão quando estiver pronto. -->
+
+<sub><img src="https://raw.githubusercontent.com/alvarofgomes/alvarofgomes/main/assets/icons/lightbulb.svg" width="14" height="14" alt="" /> Cada projeto é uma oportunidade de aprender e transformar ideias em soluções.</sub>
+
 </div>
