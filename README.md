@@ -1,16 +1,99 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Guilherme-Moura-Silva/Guilherme-Moura-Silva** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=34&duration=2800&pause=900&color=E5E5E5&center=true&vCenter=true&width=700&height=70&lines=Guilherme+Moura+Silva;Engenharia+de+Software" alt="Guilherme Moura Silva" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=800&color=B0B0B0&center=true&vCenter=true&width=620&height=40&lines=Java+%7C+POO+%7C+Gest%C3%A3o+de+Projetos;Futuro+Project+Manager;Pronto+para+o+pr%C3%B3ximo+sprint..." alt="Engenharia de Software e Gestão de Projetos" />
 
-Here are some ideas to get you started:
+[![GitHub](https://img.shields.io/badge/GitHub-Guilherme--Moura--Silva-151515?style=for-the-badge&logo=github&logoColor=E5E5E5)](https://github.com/Guilherme-Moura-Silva)
+![UCSAL](https://img.shields.io/badge/UCSAL-Engenharia_de_Software-151515?style=for-the-badge&logoColor=A8A8A8)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+
+## Sobre mim
+
+Sou Guilherme Moura Silva, estudante do 3º semestre de Engenharia de Software na UCSAL, em Camaçari, BA. Meu objetivo é me tornar Project Manager, unindo conhecimentos de desenvolvimento de software e gestão de projetos de TI.
+
+```java
+public class Developer {
+    String nome = "Guilherme Moura Silva";
+    String cargo = "Estudante de Engenharia de Software (UCSAL)";
+    String local = "Camaçari, BA - Brasil";
+    String foco = "Java, POO e Gestao de Projetos";
+    String objetivo = "Project Manager";
+    String[] stack = { "Java", "Spring", "JavaScript", "SQL", "Git", "GitHub", "Figma" };
+    boolean sempreAprendendo = true;
+
+    public void objetivo() {
+        System.out.println("pronto para o próximo sprint.");
+    }
+}
+```
+
+- Engenharia de Software · UCSAL · 3º semestre
+- Camaçari, Bahia, Brasil
+- Foco em Java, programação orientada a objetos e gestão de projetos de TI
+- Estudando banco de dados e fundamentos de Engenharia de Software
+
+## Linguagens e tecnologias
+
+<div align="center">
+
+![Java](https://img.shields.io/badge/Java-151515?style=for-the-badge&logo=openjdk&logoColor=E5E5E5)
+![JavaScript](https://img.shields.io/badge/JavaScript-151515?style=for-the-badge&logo=javascript&logoColor=E5E5E5)
+![HTML5](https://img.shields.io/badge/HTML5-151515?style=for-the-badge&logo=html5&logoColor=E5E5E5)
+![CSS3](https://img.shields.io/badge/CSS3-151515?style=for-the-badge&logo=css3&logoColor=E5E5E5)
+![Git](https://img.shields.io/badge/Git-151515?style=for-the-badge&logo=git&logoColor=E5E5E5)
+![GitHub](https://img.shields.io/badge/GitHub-151515?style=for-the-badge&logo=github&logoColor=E5E5E5)
+![Figma](https://img.shields.io/badge/Figma-151515?style=for-the-badge&logo=figma&logoColor=E5E5E5)
+
+</div>
+
+## Frameworks e banco de dados
+
+<div align="center">
+
+![Spring](https://img.shields.io/badge/Spring-151515?style=for-the-badge&logo=spring&logoColor=E5E5E5)
+![SQL](https://img.shields.io/badge/SQL-151515?style=for-the-badge&logoColor=A8A8A8)
+
+</div>
+
+## Ferramentas
+
+<div align="center">
+
+![GitHub Desktop](https://img.shields.io/badge/GitHub_Desktop-151515?style=for-the-badge&logo=github&logoColor=E5E5E5)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-151515?style=for-the-badge&logo=intellijidea&logoColor=E5E5E5)
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-151515?style=for-the-badge&logo=githubcopilot&logoColor=E5E5E5)
+
+</div>
+
+## Contato e portfólio
+
+<div align="center">
+
+[![E-mail](https://img.shields.io/badge/E--mail-151515?style=for-the-badge&logo=gmail&logoColor=E5E5E5)](mailto:guilherme.moura.contact@gmail.com)
+
+<!-- [LinkedIn](https://www.linkedin.com/in/SEU-USUARIO/) -->
+
+**Portfólio** · Em preparação
+
+<!-- Substitua a linha acima por [Portfólio](https://SEU-PORTFOLIO) quando tiver o link. -->
+
+</div>
+
+## Estatísticas
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Guilherme-Moura-Silva&show_icons=true&locale=pt-br&bg_color=151515&title_color=E5E5E5&text_color=F5F5F5&icon_color=A8A8A8&border_color=454545" alt="Estatísticas do GitHub" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Guilherme-Moura-Silva&layout=compact&langs_count=6&bg_color=151515&title_color=E5E5E5&text_color=F5F5F5&border_color=454545" alt="Linguagens mais usadas" />
+
+<img src="https://streak-stats.demolab.com?user=Guilherme-Moura-Silva&hide_border=true&background=151515&ring=A8A8A8&fire=A8A8A8&currStreakLabel=E5E5E5&sideLabels=E5E5E5&dates=999999&currStreakNum=F5F5F5&sideNums=F5F5F5" alt="Sequência de contribuições" />
+
+</div>
+
+## Contribuições
+
+<div align="center">
+  <img src="./profile-3d-contrib/profile-night-transparent.svg" alt="Gráfico 3D de contribuições" width="100%" />
+  <sub>Pronto para o próximo sprint.</sub>
+</div>
