@@ -64,10 +64,9 @@ print("Detected languages:", dict(counts))
 
 items = counts.most_common()
 total = sum(counts.values())
+Path("language-counts.json").write_text(json.dumps(dict(items), ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 language_count = len(items)
 count_label = "Language" if language_count == 1 else "Languages"
-if len(items) > 6:
-    items = items[:6] + [("Outras", sum(v for _, v in items[6:]))]
 colors = ["#eeeeee", "#c7c7c7", "#a7a7a7", "#888888", "#707070", "#595959", "#444444"]
 rows = (len(items) + 1) // 2
 height = 110 + max(rows, 1) * 24
@@ -81,12 +80,12 @@ parts = [f'<svg xmlns="http://www.w3.org/2000/svg" width="540" height="{height}"
 x = 22.0
 for i, (name, size) in enumerate(items):
     width = 496 * size / total
-    parts.append(f'<rect x="{x:.2f}" y="67" width="{width:.2f}" height="9" fill="{colors[i]}" clip-path="url(#bar)"/>')
+    parts.append(f'<rect x="{x:.2f}" y="67" width="{width:.2f}" height="9" fill="{colors[i % len(colors)]}" clip-path="url(#bar)"/>')
     x += width
     col, row = i % 2, i // 2
     left = 28 + col * 254
     y = 98 + row * 24
-    parts.append(f'<circle cx="{left}" cy="{y-4}" r="4" fill="{colors[i]}"/><text x="{left+12}" y="{y}">{html.escape(name)}</text><text x="{left+222}" y="{y}" text-anchor="end" fill="#aaaaaa">{size/total*100:.1f}%</text>')
+    parts.append(f'<circle cx="{left}" cy="{y-4}" r="4" fill="{colors[i % len(colors)]}"/><text x="{left+12}" y="{y}">{html.escape(name)}</text><text x="{left+222}" y="{y}" text-anchor="end" fill="#aaaaaa">{size/total*100:.1f}%</text>')
 if not items:
     parts.append('<text x="270" y="98" text-anchor="middle" fill="#aaaaaa">Nenhuma linguagem detectada nos repositórios públicos.</text>')
 parts.append('</g></svg>')
