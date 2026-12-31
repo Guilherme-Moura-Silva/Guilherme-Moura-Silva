@@ -55,13 +55,9 @@ public class Developer {
 ## `>` Estatísticas
 
 <div align="center">
-
-<img src="./github-stats.svg" alt="Estatísticas do GitHub" />
-
-<img src="./most-used-languages.svg" alt="Most used languages" />
-
-<img src="https://streak-stats.demolab.com?user=Guilherme-Moura-Silva&hide_border=true&background=151515&ring=A8A8A8&fire=A8A8A8&currStreakLabel=E5E5E5&sideLabels=E5E5E5&dates=999999&currStreakNum=F5F5F5&sideNums=F5F5F5" alt="Sequência de contribuições" />
-
+  <img src="./github-stats.svg" width="480" alt="Estatísticas do GitHub" /><br />
+  <img src="./most-used-languages.svg" width="480" alt="Most used languages" /><br />
+  <img src="https://streak-stats.demolab.com?user=Guilherme-Moura-Silva&hide_border=true&background=151515&ring=A8A8A8&fire=A8A8A8&currStreakLabel=E5E5E5&sideLabels=E5E5E5&dates=999999&currStreakNum=F5F5F5&sideNums=F5F5F5" width="480" alt="Sequência de contribuições" />
 </div>
 
 ## `>` Contribuições
