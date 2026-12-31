@@ -4,6 +4,7 @@ import json
 import os
 from pathlib import Path
 from urllib.request import Request, urlopen
+from urllib.error import HTTPError
 
 owner = os.environ.get("GITHUB_REPOSITORY_OWNER", "Guilherme-Moura-Silva")
 token = os.environ.get("GITHUB_TOKEN")
@@ -29,7 +30,12 @@ extensions = {
 excluded_dirs = {".github", "node_modules", "vendor", "dist", "build", ".git"}
 def source_languages(repo):
     branch = repo.get("default_branch") or "main"
-    tree = fetch("/repos/" + repo["full_name"] + "/git/trees/" + branch + "?recursive=1")
+    try:
+        tree = fetch("/repos/" + repo["full_name"] + "/git/trees/" + branch + "?recursive=1")
+    except HTTPError as error:
+        if error.code in (404, 409):
+            return collections.Counter()
+        raise
     result = collections.Counter()
     for entry in tree.get("tree", []):
         path = Path(entry["path"])
@@ -47,7 +53,10 @@ while True:
     for repo in repos:
         if not repo["fork"] and not repo["private"] and repo["name"].lower() != owner.lower():
             languages = fetch("/repos/" + repo["full_name"] + "/languages")
-            counts.update(languages or source_languages(repo))
+            # Include source files even if GitHub has not indexed every language yet.
+            source = source_languages(repo)
+            combined = collections.Counter(languages) | source
+            counts.update(combined)
     if len(repos) < 100:
         break
     page += 1
@@ -55,27 +64,31 @@ print("Detected languages:", dict(counts))
 
 items = counts.most_common()
 total = sum(counts.values())
+language_count = len(items)
+count_label = "Language" if language_count == 1 else "Languages"
 if len(items) > 6:
     items = items[:6] + [("Outras", sum(v for _, v in items[6:]))]
 colors = ["#eeeeee", "#c7c7c7", "#a7a7a7", "#888888", "#707070", "#595959", "#444444"]
 rows = (len(items) + 1) // 2
-height = 78 + max(rows, 1) * 24
+height = 110 + max(rows, 1) * 24
 parts = [f'<svg xmlns="http://www.w3.org/2000/svg" width="540" height="{height}" viewBox="0 0 540 {height}" role="img" aria-label="Most used languages">',
          '<g font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#e5e5e5">',
-         '<text x="270" y="23" text-anchor="middle" font-size="15">Most used languages</text>',
-         '<defs><clipPath id="bar"><rect x="22" y="35" width="496" height="9" rx="4.5"/></clipPath></defs>',
-         '<rect x="22" y="35" width="496" height="9" rx="4.5" fill="#444444"/>']
+         '<g transform="translate(22 8)" fill="none" stroke="#b0b0b0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h16v12H9l-4 4v-4H2Z"/><path d="m8 7-3 2 3 2m4-4 3 2-3 2"/></g>',
+         f'<text x="48" y="23" fill="#b0b0b0" font-size="15">{language_count} {count_label}</text>',
+         '<text x="270" y="55" text-anchor="middle" font-size="15">Most used languages</text>',
+         '<defs><clipPath id="bar"><rect x="22" y="67" width="496" height="9" rx="4.5"/></clipPath></defs>',
+         '<rect x="22" y="67" width="496" height="9" rx="4.5" fill="#444444"/>']
 x = 22.0
 for i, (name, size) in enumerate(items):
     width = 496 * size / total
-    parts.append(f'<rect x="{x:.2f}" y="35" width="{width:.2f}" height="9" fill="{colors[i]}" clip-path="url(#bar)"/>')
+    parts.append(f'<rect x="{x:.2f}" y="67" width="{width:.2f}" height="9" fill="{colors[i]}" clip-path="url(#bar)"/>')
     x += width
     col, row = i % 2, i // 2
     left = 28 + col * 254
-    y = 66 + row * 24
+    y = 98 + row * 24
     parts.append(f'<circle cx="{left}" cy="{y-4}" r="4" fill="{colors[i]}"/><text x="{left+12}" y="{y}">{html.escape(name)}</text><text x="{left+222}" y="{y}" text-anchor="end" fill="#aaaaaa">{size/total*100:.1f}%</text>')
 if not items:
-    parts.append('<text x="270" y="67" text-anchor="middle" fill="#aaaaaa">Nenhuma linguagem detectada nos repositórios públicos.</text>')
+    parts.append('<text x="270" y="98" text-anchor="middle" fill="#aaaaaa">Nenhuma linguagem detectada nos repositórios públicos.</text>')
 parts.append('</g></svg>')
 Path("most-used-languages.svg").write_text("\n".join(parts), encoding="utf-8")
 
