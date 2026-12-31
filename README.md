@@ -14,8 +14,6 @@
 
 ## `>` Sobre mim
 
-Sou Guilherme Moura Silva, estudante do 3º semestre de Engenharia de Software na UCSAL, em Camaçari, BA. Meu objetivo é me tornar Project Manager, unindo conhecimentos de desenvolvimento de software e gestão de projetos de TI.
-
 ```java
 public class Developer {
     String nome = "Guilherme Moura Silva";
@@ -32,10 +30,9 @@ public class Developer {
 }
 ```
 
-- Engenharia de Software · UCSAL · 3º semestre
-- Camaçari, Bahia, Brasil
-- Foco em Java, programação orientada a objetos e gestão de projetos de TI
-- Estudando banco de dados e fundamentos de Engenharia de Software
+- <img src="https://raw.githubusercontent.com/alvarofgomes/alvarofgomes/main/assets/icons/graduation.svg" width="18" height="18" alt="" /> **Estudante de Engenharia de Software** na UCSAL · 3º semestre
+- <img src="https://raw.githubusercontent.com/alvarofgomes/alvarofgomes/main/assets/icons/briefcase.svg" width="18" height="18" alt="" /> Em busca da **primeira oportunidade ou estágio em TI**
+- <img src="https://raw.githubusercontent.com/alvarofgomes/alvarofgomes/main/assets/icons/leaf.svg" width="18" height="18" alt="" /> Sempre aprendendo: [**certificados**](https://github.com/Guilherme-Moura-Silva/certificados) em cursos, bootcamps e trilhas de desenvolvimento de software.
 
 ## `>` Linguagens e tecnologias
 
