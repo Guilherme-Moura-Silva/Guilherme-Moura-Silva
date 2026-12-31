@@ -5,7 +5,7 @@
 
 ![Portfólio em preparação](https://img.shields.io/badge/Portfólio-777777?style=for-the-badge&logo=googlechrome&logoColor=white)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-151515?style=for-the-badge&logo=linkedin&logoColor=E5E5E5)](https://www.linkedin.com/feed/foryou/)
-[![E-mail](https://img.shields.io/badge/E--mail-guilherme.moura.contact%40gmail.com-151515?style=for-the-badge&logo=gmail&logoColor=E5E5E5&labelColor=555555)](mailto:guilherme.moura.contact@gmail.com)
+[![E-mail](https://img.shields.io/badge/Email-151515?style=for-the-badge&logo=gmail&logoColor=A8A8A8)](mailto:guilherme.moura.contact@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-151515?style=for-the-badge&logo=instagram&logoColor=E5E5E5)](https://www.instagram.com/guiim0ura/)
 
 <!-- Portfólio em preparação. Quando estiver pronto, adicione o link ao badge. -->
@@ -80,7 +80,7 @@ public class Developer {
 <div align="center">
 
 ![Portfólio em construção](https://img.shields.io/badge/Portfólio_em_construção-777777?style=for-the-badge&logo=googlechrome&logoColor=white)
-[![E-mail](https://img.shields.io/badge/E--mail-guilherme.moura.contact%40gmail.com-151515?style=for-the-badge&logo=gmail&logoColor=E5E5E5&labelColor=555555)](mailto:guilherme.moura.contact@gmail.com)
+[![E-mail](https://img.shields.io/badge/Email-151515?style=for-the-badge&logo=gmail&logoColor=A8A8A8)](mailto:guilherme.moura.contact@gmail.com)
 
 <!-- Adicione o link do portfólio ao botão quando estiver pronto. -->
 
