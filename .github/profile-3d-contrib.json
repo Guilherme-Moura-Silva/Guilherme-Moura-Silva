@@ -1,0 +1,17 @@
+{
+  "type": "normal",
+  "fileName": "profile-night-transparent.svg",
+  "backgroundColor": "transparent",
+  "foregroundColor": "#999999",
+  "strongColor": "rgb(235,235,235)",
+  "weakColor": "#777777",
+  "radarColor": "rgb(210,210,210)",
+  "growingAnimation": true,
+  "contribColors": [
+    "rgb(65,65,65)",
+    "rgb(95,95,95)",
+    "rgb(130,130,130)",
+    "rgb(180,180,180)",
+    "rgb(235,235,235)"
+  ]
+}
