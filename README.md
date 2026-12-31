@@ -1,7 +1,7 @@
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=34&duration=2800&pause=900&color=E5E5E5&center=true&vCenter=true&width=700&height=70&lines=Guilherme+Moura+Silva;Engenharia+de+Software" alt="Guilherme Moura Silva" />
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=800&color=B0B0B0&center=true&vCenter=true&width=620&height=40&lines=Java+%7C+POO+%7C+Gest%C3%A3o+de+Projetos;Futuro+Project+Manager;Pronto+para+o+pr%C3%B3ximo+sprint..." alt="Engenharia de Software e Gestão de Projetos" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=800&color=B0B0B0&center=true&vCenter=true&width=620&height=40&lines=Java+%7C+POO+%7C+Gest%C3%A3o+de+Projetos;Futuro+Project+Manager" alt="Engenharia de Software e Gestão de Projetos" />
 
 ![Portfólio em preparação](https://img.shields.io/badge/Portfólio-777777?style=for-the-badge&logo=googlechrome&logoColor=white)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-151515?style=for-the-badge&logo=linkedin&logoColor=E5E5E5)](https://www.linkedin.com/feed/foryou/)
@@ -23,16 +23,12 @@ public class Developer {
     String objetivo = "Project Manager";
     String[] stack = { "Java", "Spring", "JavaScript", "SQL", "Git", "GitHub", "Figma" };
     boolean sempreAprendendo = true;
-
-    public void objetivo() {
-        System.out.println("pronto para o próximo sprint.");
-    }
 }
 ```
 
-- <img src="https://raw.githubusercontent.com/alvarofgomes/alvarofgomes/main/assets/icons/graduation.svg" width="18" height="18" alt="" /> **Estudante de Engenharia de Software** na UCSAL · 3º semestre
-- <img src="https://raw.githubusercontent.com/alvarofgomes/alvarofgomes/main/assets/icons/briefcase.svg" width="18" height="18" alt="" /> Em busca da **primeira oportunidade ou estágio em TI**
-- <img src="https://raw.githubusercontent.com/alvarofgomes/alvarofgomes/main/assets/icons/leaf.svg" width="18" height="18" alt="" /> Sempre aprendendo: [**certificados**](https://github.com/Guilherme-Moura-Silva/certificados) em cursos, bootcamps e trilhas de desenvolvimento de software.
+- <img src="./assets/icons/graduation.svg" width="18" height="18" alt="" /> **Estudante de Engenharia de Software** na UCSAL · 3º semestre
+- <img src="./assets/icons/briefcase.svg" width="18" height="18" alt="" /> Em busca da **primeira oportunidade ou estágio em TI**
+- <img src="./assets/icons/leaf.svg" width="18" height="18" alt="" /> Sempre aprendendo: [**certificados**](https://github.com/Guilherme-Moura-Silva/certificados) em cursos, bootcamps e trilhas de desenvolvimento de software.
 
 ## `>` Tecnologias
 
@@ -62,7 +58,7 @@ public class Developer {
 
 <img src="./github-stats.svg" alt="Estatísticas do GitHub" />
 
-<img src="./github-languages.svg" alt="Most used languages" />
+<img src="./most-used-languages.svg" alt="Most used languages" />
 
 <img src="https://streak-stats.demolab.com?user=Guilherme-Moura-Silva&hide_border=true&background=151515&ring=A8A8A8&fire=A8A8A8&currStreakLabel=E5E5E5&sideLabels=E5E5E5&dates=999999&currStreakNum=F5F5F5&sideNums=F5F5F5" alt="Sequência de contribuições" />
 
@@ -72,7 +68,7 @@ public class Developer {
 
 <div align="center">
   <img src="./profile-3d-contrib/profile-night-transparent.svg" alt="Gráfico 3D de contribuições" width="100%" />
-  <sub>Pronto para o próximo sprint.</sub>
+
 </div>
 
 ## `>` Contato
