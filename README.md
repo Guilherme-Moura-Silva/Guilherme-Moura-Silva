@@ -4,7 +4,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=800&color=B0B0B0&center=true&vCenter=true&width=620&height=40&lines=Java+%7C+POO+%7C+Gest%C3%A3o+de+Projetos;Futuro+Project+Manager" alt="Engenharia de Software e Gestão de Projetos" />
 
 ![Portfólio em preparação](https://img.shields.io/badge/Portfólio-777777?style=for-the-badge&logo=googlechrome&logoColor=white)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-151515?style=for-the-badge&logo=linkedin&logoColor=E5E5E5)](https://www.linkedin.com/feed/foryou/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-151515?style=for-the-badge&logo=linkedin&logoColor=E5E5E5)](https://www.linkedin.com/in/guilherme-moura-silva-6493b83a7/)
 [![E-mail](https://img.shields.io/badge/Email-151515?style=for-the-badge&logo=gmail&logoColor=A8A8A8)](mailto:guilherme.moura.contact@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-151515?style=for-the-badge&logo=instagram&logoColor=E5E5E5)](https://www.instagram.com/guiim0ura/)
 
